@@ -1,0 +1,92 @@
+canonical_identifier: bkk:krp/KR6k0101/v1
+canonical_location: https://kanripo.org/bkk/KR6k0101/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梵網經直解事義
+  identifiers:
+    alt_id:
+    - X38n0698
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X38/X38n0698.xml
+    old_id: X38n0698
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0101_000.yaml, hash: 'sha256:1580125b494696986a823fcf03f81ae14f82bd2ebd8dbf78efb41a4d2413ebbc'}
+  - {seq: 1, filename: KR6k0101_001.yaml, hash: 'sha256:a1f70fb312cd45c832948b90baafe5348391f00217c9f303795e3c20d8f447db'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0101_001.markers.yaml, hash: 'sha256:2490ac67b1ce4d919a5aecb312d2a8f139b3af61d7593c28ca863e016e6001c1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0101_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13307
+  label: 附直解事義
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0101_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 上卷之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0101_X_001-mulu-2
+    span:
+    - body
+    - 4883
+    - 4883
+  label: 上卷之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0101_X_001-mulu-3
+    span:
+    - body
+    - 8012
+    - 8012
+  label: 下卷之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0101_X_001-mulu-4
+    span:
+    - body
+    - 11546
+    - 11546
+  label: 下卷之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0101_X_001-mulu-5
+    span:
+    - body
+    - 12738
+    - 12738
+  label: No. 698-A 梵網經直解䟦並頌
+  type: mulu
+  level: 1
+hash: sha256:f7d86a342fceffddcda74f7858458664e868c067e6466c68c7665eb2798dd797
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
