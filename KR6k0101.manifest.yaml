@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0101/v1
 canonical_location: https://kanripo.org/bkk/KR6k0101/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梵網經直解事義
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0101_000.yaml, hash: 'sha256:1580125b494696986a823fcf03f81ae14f82bd2ebd8dbf78efb41a4d2413ebbc'}
-  - {seq: 1, filename: KR6k0101_001.yaml, hash: 'sha256:2f1a68b97adc3fce68b4af1e866f9cf9f356c5b3316fc4385535377f0d788c02'}
+  - {seq: 1, filename: KR6k0101_001.yaml, hash: 'sha256:4d6adc1af0175e5ceb1c752542467c954bbf675c27c0aeaac0dd785a597c0ef2'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0101_000.markers.yaml, hash: 'sha256:c481972b393b8757f2608d32214680d940ec22f7c4e89436cd7578488616502f'}
-  - {seq: 1, role: markers, filename: assets/KR6k0101_001.markers.yaml, hash: 'sha256:354cec3cc41605dc29f73c04e6f283fc8a7bd1fdd3c325f69f0a972c21a071bc'}
+  - {seq: 1, role: markers, filename: assets/KR6k0101_001.markers.yaml, hash: 'sha256:ccd4d991b2bc0a13f72ff9050b5c6996eb62761c7c39999c5ee1012b2cff7966'}
 table_of_contents:
 - ref:
     seq: 1
@@ -87,4 +87,7 @@ table_of_contents:
   label: No. 698-A 梵網經直解䟦並頌
   type: mulu
   level: 1
-hash: sha256:72974a5a4a1c44ebaefdf0833dcbe157c26556b3ea38f2352dddb5bac7009fff
+hash: sha256:a42992acff209d55a52bde6030b47d48e71dd1116203f09a552dddfd9921b569
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
